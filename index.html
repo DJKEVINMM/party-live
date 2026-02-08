@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Radio Party</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="preload">
+    <header>
+        <img src="assets/logo.png" alt="Logo" class="header-logo-img">
+        <h1 class="station-name">Radio Party</h1>
+        <p class="station-description">La mejor música 24/7</p>
+    </header>
+
+    <main>
+        <div class="player">
+            <div class="player-artwork">
+                <img src="" alt="Artwork">
+            </div>
+            <div class="player-cover">
+                <img src="" alt="Cover" class="player-cover-image">
+            </div>
+            <div class="song-now">
+                <span class="song-name"></span>
+                <span class="song-artist"></span>
+            </div>
+            <button class="player-button-play">Play</button>
+            <div class="visualizer" data-bars="40" data-max-height="255"></div>
+
+            <div class="player-volume-wrapper">
+                <input type="range" class="player-volume" min="0" max="100" value="100">
+            </div>
+
+            <div id="lyrics"></div>
+
+            <div id="history"></div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
